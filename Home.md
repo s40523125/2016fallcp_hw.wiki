@@ -6,3 +6,5 @@ Welcome to the 2016fallcp_hw wiki!
 
 #3.2016/10/07
 到
+#4.計概課程網誌
+https://mdecourse.github.io/2016fallcpa/#/
