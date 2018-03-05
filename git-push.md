@@ -8,7 +8,7 @@
 
 (git config --global user.name "名稱")輸入身分名稱
 
-(git config --global user.email)信箱輸入身分信箱
+(git config --global user.email "信箱")信箱輸入身分信箱
 
 (git add -A)允許所有改版資料
 
