@@ -12,6 +12,8 @@
 
 (git add -A)允許所有改版資料
 
+(git rm --cached)不允許指定改版資料
+
 (git commit -m "輸入訊息")給改版資料一個名稱
 
 (git push origin gh-pages)把資料推送回原本下載資料的網址
